@@ -241,6 +241,7 @@ yt:video:video:oB1SAvBucC4
 yt:video:video:o3vcIOFg75A
 yt:video:video:o3MFwIRYTQI
 yt:video:video:nwXlsdwrRyU
+yt:video:video:nvCvtZDTddc
 yt:video:video:nocRjgzCTP8
 yt:video:video:nlW_8gWeu0o
 yt:video:video:nf156-SDOM0
@@ -992,6 +993,7 @@ yt:video:video:DO6dJVWO8p4
 yt:video:video:DO1QU0NxJC4
 yt:video:video:DLrb8I7QtXE
 yt:video:video:DIG6bAMOrNk
+yt:video:video:DGW_HyLxGD4
 yt:video:video:DEQpgZe-Tcw
 yt:video:video:DAgsWBqhFno
 yt:video:video:D9yw7Q4aX_c
